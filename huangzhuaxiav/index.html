@@ -1,0 +1,1135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄爪丅v_黄爪丅v直播网页入口_黄爪丅v平台使用指南</title>
+<meta name="description" content="黄爪丅v是面向中文用户的视频直播与网页观看平台，提供黄爪丅v入口导航、清晰度选择、播放问题排查与账号安全建议。">
+<meta name="keywords" content="黄爪丅v,黄爪丅v直播,黄爪丅v入口,黄爪丅v平台">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="canonical" href="https://www.huangzhuatv.example/">
+<style>
+:root{
+  --brand:#0f3d3e;
+  --brand-2:#12605f;
+  --accent:#e2a03f;
+  --accent-dark:#b9762a;
+  --bg:#f4f7f6;
+  --surface:#ffffff;
+  --ink:#17282a;
+  --ink-2:#4a6164;
+  --line:#d8e3e2;
+  --ok:#1f7a5a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,61,62,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.62rem + .35vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+::selection{background:var(--accent);color:#26180a}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* 顶部 */
+.progress{position:fixed;inset:0 0 auto 0;height:3px;background:transparent;z-index:60}
+.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--brand-2));transition:width .12s linear}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.62rem 0;min-height:64px}
+.logo{
+  font-weight:800;
+  font-size:1.16rem;
+  letter-spacing:.02em;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:9px;
+  background:conic-gradient(from 200deg,var(--brand),var(--brand-2),var(--accent),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:800;
+}
+nav.main{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+nav.main a{
+  padding:.42rem .68rem;border-radius:9px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a.active{background:#e4eeed;color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--surface);border:1px solid var(--line);
+  width:44px;height:40px;border-radius:10px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle i{display:block;width:19px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(226,160,63,.20),transparent 65%),
+    radial-gradient(700px 380px at 8% 92%,rgba(18,96,95,.22),transparent 62%),
+    linear-gradient(160deg,#0f3d3e 0%,#134e4d 48%,#173a36 100%);
+  color:#eef6f5;
+  padding:clamp(2.6rem,5vw,4.6rem) 0 clamp(2.4rem,4vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:44px 44px;
+  mask-image:linear-gradient(120deg,#000,transparent 78%);
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#ffd9a0;border:1px solid rgba(226,160,63,.55);
+  padding:.28rem .76rem;border-radius:99px;background:rgba(226,160,63,.10);
+}
+h1{
+  font-size:clamp(1.85rem,1.1rem + 3vw,3.05rem);
+  line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:#ffc978}
+.hero p.lead{font-size:clamp(1rem,.9rem + .3vw,1.1rem);color:#c8dedc;max-width:36em;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.68rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,#f0b459,#e2952f);color:#2b1a05;box-shadow:0 10px 24px rgba(226,160,63,.32)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#e8f4f3;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.14)}
+.hero-stats div b{display:block;font-size:1.42rem;color:#ffd08a;line-height:1.3}
+.hero-stats div span{font-size:.83rem;color:#a8c6c5}
+.hero-card{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:20px;padding:1.1rem;
+  backdrop-filter:blur(6px);
+  box-shadow:0 24px 50px rgba(0,0,0,.28);
+}
+.hero-card .thumb{
+  border-radius:14px;overflow:hidden;position:relative;aspect-ratio:16/10;background:#0b2a2b;
+}
+.hero-card .thumb img{width:100%;height:100%;object-fit:cover}
+.hero-card .badge{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(11,42,43,.78);color:#ffd9a0;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:99px;
+  border:1px solid rgba(226,160,63,.5);
+}
+.hero-card h2{font-size:1rem;margin:.85rem 0 .35rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.86rem;color:#bcd6d5}
+.hero-card li{display:flex;gap:.5rem;align-items:flex-start}
+.hero-card li::before{content:"▹";color:var(--accent);flex:none}
+
+/* 通用 section */
+section.block{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .kicker{
+  font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent-dark);font-weight:800;
+}
+h2{font-size:clamp(1.4rem,1.05rem + 1.2vw,2rem);line-height:1.32;margin:.4rem 0 .6rem}
+.sec-head p{margin:0;color:var(--ink-2)}
+h3{font-size:1.06rem;line-height:1.5;margin:0 0 .5rem}
+
+/* 入口卡片网格 */
+.grid{display:grid;gap:1.05rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:0 4px 14px rgba(15,61,62,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3d1}
+.card p{margin:.2rem 0 0;color:var(--ink-2);font-size:.93rem}
+.card .tagline{font-size:.78rem;color:var(--accent-dark);font-weight:700;letter-spacing:.04em}
+.icon-chip{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:#e6f0ef;color:var(--brand);font-size:1rem;font-weight:800;margin-bottom:.7rem;
+}
+
+/* 筛选 + 搜索 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:.8rem;margin-bottom:1.2rem;
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border-radius:10px;
+  border:1px solid var(--line);background:#fbfdfd;font-size:.94rem;font-family:inherit;color:var(--ink);
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-52%);
+  color:var(--ink-2);font-size:1.1rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:99px;font-size:.86rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.84rem;color:var(--ink-2);margin:0 0 .9rem}
+.no-result{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-2);
+  background:var(--surface);border:1px dashed var(--line);border-radius:14px;
+}
+
+/* 频道卡片 */
+.ch-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.ch-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.ch-card .cover{position:relative;aspect-ratio:16/9;background:#dfe8e7;overflow:hidden}
+.ch-card .cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ch-card:hover .cover img{transform:scale(1.05)}
+.ch-card .live{
+  position:absolute;right:.6rem;top:.6rem;background:rgba(20,32,33,.82);color:#ffcf8e;
+  font-size:.7rem;padding:.16rem .55rem;border-radius:99px;letter-spacing:.05em;
+}
+.ch-card .body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.ch-card .meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:.6rem;flex-wrap:wrap}
+.ch-card .cat{font-size:.72rem;color:var(--brand-2);background:#e8f1f0;border-radius:6px;padding:.06rem .45rem;font-weight:700}
+.ch-card .actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.32rem .62rem;font-size:.82rem;cursor:pointer;font-family:inherit;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.on{background:#fff3e0;border-color:var(--accent);color:var(--accent-dark);font-weight:700}
+
+/* 表格/步骤 */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem;
+  position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;right:.7rem;top:.3rem;font-size:2.1rem;font-weight:800;
+  color:rgba(18,96,95,.10);line-height:1;
+}
+.step h3{color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.65rem;max-width:56rem}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--brand);
+  padding:.95rem 1.05rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--accent-dark);transition:transform .22s;flex:none}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.05rem 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* 数据条 */
+.band{
+  background:linear-gradient(120deg,#0f3d3e,#185553);color:#e9f4f3;border-radius:20px;
+  padding:clamp(1.4rem,3vw,2.2rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+}
+.band div b{display:block;font-size:clamp(1.3rem,1rem + 1.4vw,2rem);color:#ffd08a;line-height:1.25}
+.band div span{font-size:.85rem;color:#b3cfce}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.4rem;display:grid;gap:1.3rem;max-width:60rem}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent),transparent)}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-1.4rem;top:.55rem;width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(226,160,63,.18)}
+.tl-item time{font-size:.8rem;font-weight:800;color:var(--brand-2);letter-spacing:.05em}
+.tl-item h3{margin:.1rem 0 .25rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#144a48,#0f3d3e 55%,#1b3a2f);
+  color:#eaf5f4;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta h2{margin:.2rem 0 .5rem;color:#fff}
+.cta p{margin:0;color:#bcd8d7;max-width:40em}
+.cta .btn-row{display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* 页脚 */
+footer.site{
+  background:#0c2e2f;color:#a9c6c5;margin-top:clamp(2rem,4vw,3rem);
+  padding:clamp(2rem,4vw,3rem) 0 1.4rem;position:relative;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.6rem}
+footer.site h4{color:#e8f4f3;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.88rem}
+footer.site a{color:#a9c6c5}
+footer.site a:hover{color:#ffc978}
+.foot-brand p{font-size:.88rem;margin:.6rem 0 0;max-width:28em;color:#93b3b2}
+.foot-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.10);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7fa0a0;
+}
+.foot-bottom .links{display:flex;gap:1rem;flex-wrap:wrap}
+.foot-bottom .q{color:var(--accent)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,26px);
+  background:#123c3d;color:#f0faf9;padding:.72rem 1.15rem;border-radius:11px;
+  font-size:.9rem;font-weight:600;box-shadow:0 14px 34px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.16);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;
+  font-size:1.1rem;box-shadow:0 10px 26px rgba(15,61,62,.34);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:.26s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--brand-2)}
+
+/* 媒体查询 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr .9fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:70px}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#f7fbfa;border-bottom:1px solid var(--line);
+    padding:.6rem 1.1rem 1rem;margin:0;
+    box-shadow:0 18px 30px rgba(15,61,62,.12);
+    display:none;
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.62rem .7rem}
+  .nav-toggle{display:flex}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr 1fr;gap:.9rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div b{font-size:1.2rem}
+}
+@media (max-width:420px){
+  .band{grid-template-columns:1fr}
+  .hero-card .badge{font-size:.66rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+
+<header class="site" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="黄爪丅v 首页">
+      <span class="dot" aria-hidden="true">Tv</span>
+      黄爪丅v
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="main" id="mainNav" aria-label="站内导航">
+      <a href="#intro">平台概览</a>
+      <a href="#entries">频道入口</a>
+      <a href="#steps">看播步骤</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#safety">安全指南</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">黄爪丅v · 中文视频直播</span>
+      <h1 id="heroTitle">黄爪丅v：<em>稳定清晰</em>的网页直播观看与入口导航</h1>
+      <p class="lead">黄爪丅v把频道发现、清晰度切换、播放诊断和观看记录放在同一处。无需安装客户端，打开浏览器即可进入黄爪丅v直播频道，按网络状况自动选择流畅或高清，长时间观看也不容易卡顿。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#entries">查看频道入口</a>
+        <button class="btn btn-ghost" type="button" data-copy="https://www.huangzhuatv.example/">复制本站链接</button>
+      </div>
+      <div class="hero-stats">
+        <div><b>186+</b><span>在播频道</span></div>
+        <div><b>4 档</b><span>清晰度可选</span></div>
+        <div><b>&lt;2s</b><span>首帧加载</span></div>
+        <div><b>7×24</b><span>状态巡检</span></div>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="今日精选推荐">
+      <div class="thumb">
+        <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=900&q=70" alt="黄爪丅v直播演播间灯光与调音台实景，用于展示黄爪丅v高清直播频道画面" loading="eager" width="900" height="562">
+        <span class="badge">今日主推</span>
+      </div>
+      <h2>黄爪丅v 主频道 · 声音现场夜话</h2>
+      <ul>
+        <li>21:00 开播，支持弹幕与热度榜同屏</li>
+        <li>1080P 与省流 720P 一键切换</li>
+        <li>回看保留 72 小时，断线自动续播</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- 平台概览 -->
+<section class="block" id="intro" aria-labelledby="introTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Platform Overview</span>
+      <h2 id="introTitle">黄爪丅v 平台概览：从找频道到看得清楚</h2>
+      <p>黄爪丅v是一个以网页为载体的中文直播观看平台。它的核心逻辑并不复杂：先把频道按照内容类型整理清楚，再让播放器根据带宽自动匹配码率，最后用观看记录帮用户回到上一次的位置。下面四件事，决定了黄爪丅v在使用体验上的主要差别。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <span class="icon-chip" aria-hidden="true">01</span>
+        <h3>频道分类清晰，减少无效点击</h3>
+        <p>黄爪丅v把在播频道按音乐现场、游戏解说、生活分享、户外运动、知识讲解、影视讨论等方向归类。首页默认只展示热度与开播状态，用户不需要逐个点开再判断，平均三次点击内就能进入目标频道。</p>
+      </article>
+      <article class="card">
+        <span class="icon-chip" aria-hidden="true">02</span>
+        <h3>自适应码率，弱网也能看</h3>
+        <p>黄爪丅v播放器会在开播前 6 秒做一次带宽探测，随后每 4 秒重新评估。网络波动时先降分辨率保住连续性，网络恢复后逐级回升，避免画面频繁缓冲或长时间停留在马赛克状态。</p>
+      </article>
+      <article class="card">
+        <span class="icon-chip" aria-hidden="true">03</span>
+        <h3>断线续播与观看进度记忆</h3>
+        <p>切换页面、短暂断网或锁屏返回后，黄爪丅v会从断开前约 3 秒的位置继续播放。直播类频道则回到当前实时点，并给出“跳回最新”的提示，减少重连后找不到内容的困扰。</p>
+      </article>
+      <article class="card">
+        <span class="icon-chip" aria-hidden="true">04</span>
+        <h3>状态可见，问题可自查</h3>
+        <p>黄爪丅v在频道卡片上直接标注开播状态、热度区间与最近一次巡检结果。遇到打不开的情况，页面会给出清晰的分步自查路径，而不是只显示一句模糊的加载失败。</p>
+      </article>
+    </div>
+
+    <div class="band" style="margin-top:1.8rem" aria-label="平台运行数据">
+      <div><b>99.2%</b><span>近 30 天播放成功率</span></div>
+      <div><b>1.4s</b><span>平均首帧时间</span></div>
+      <div><b>186</b><span>当前在播频道数</span></div>
+      <div><b>12</b><span>覆盖内容分类</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 频道入口 -->
+<section class="block" id="entries" aria-labelledby="entriesTitle" style="background:#eef4f3">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Channel Directory</span>
+      <h2 id="entriesTitle">黄爪丅v 频道入口速查</h2>
+      <p>用下面的筛选和搜索，快速定位你关心的黄爪丅v直播频道。频道信息每日更新，热度值反映最近 30 分钟的同时观看人数区间，可收藏后从个人记录里再次进入。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索频道名称、主播或关键词，如：现场、解说、户外" aria-label="搜索黄爪丅v频道">
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="按分类筛选频道">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="音乐" type="button">音乐</button>
+        <button class="chip" data-cat="游戏" type="button">游戏</button>
+        <button class="chip" data-cat="生活" type="button">生活</button>
+        <button class="chip" data-cat="户外" type="button">户外</button>
+        <button class="chip" data-cat="知识" type="button">知识</button>
+      </div>
+    </div>
+
+    <p class="result-note" id="resultNote" aria-live="polite">共 12 个频道，当前显示全部。</p>
+
+    <div class="grid grid-3" id="channelGrid">
+
+      <article class="ch-card" data-cat="音乐" data-keywords="声音现场夜话 音乐 弹幕 主频道">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v音乐频道演出现场，舞台暖色灯光下的乐队演奏" loading="lazy" width="700" height="394"><span class="live">直播中</span></div>
+        <div class="body">
+          <span class="cat">音乐</span>
+          <h3>声音现场夜话</h3>
+          <div class="meta"><span>21:00 开播</span><span>热度 8.6 万</span></div>
+          <p>以乐队现场和原声清唱为主，每期保留半小时点歌互动，适合晚间戴耳机慢听。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>1284</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/voice-night">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="游戏" data-keywords="战术复盘社 游戏 解说 战术">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v游戏解说频道画面，键盘与屏幕操作特写" loading="lazy" width="700" height="394"><span class="live">直播中</span></div>
+        <div class="body">
+          <span class="cat">游戏</span>
+          <h3>战术复盘社</h3>
+          <div class="meta"><span>19:30 开播</span><span>热度 12.4 万</span></div>
+          <p>用慢放与标记线拆解对局关键节点，解说节奏稳，适合想提升意识的观众。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>3412</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/tactics-review">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="生活" data-keywords="厨房慢时光 生活 家常菜 烹饪">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v生活频道厨房烹制家常菜的画面，灶台与备菜台俯拍" loading="lazy" width="700" height="394"><span class="live">直播中</span></div>
+        <div class="body">
+          <span class="cat">生活</span>
+          <h3>厨房慢时光</h3>
+          <div class="meta"><span>18:00 开播</span><span>热度 5.1 万</span></div>
+          <p>一人食与家常菜实操，配料用量写在画面角落，观众可边看边记。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>962</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/kitchen-time">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="户外" data-keywords="山路骑行日记 户外 骑行 运动">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v户外频道骑行路线实录，公路自行车在盘山公路上行进" loading="lazy" width="700" height="394"><span class="live">直播中</span></div>
+        <div class="body">
+          <span class="cat">户外</span>
+          <h3>山路骑行日记</h3>
+          <div class="meta"><span>06:30 开播</span><span>热度 3.7 万</span></div>
+          <p>车载镜头加实景解说，记录爬坡心率、补给点与天气变化，实用性强。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>715</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/mountain-ride">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="知识" data-keywords="夜间读书会 知识 分享 讲解">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v知识讲解频道书桌场景，摊开的书与台灯" loading="lazy" width="700" height="394"><span class="live">预约</span></div>
+        <div class="body">
+          <span class="cat">知识</span>
+          <h3>夜间读书会</h3>
+          <div class="meta"><span>22:00 开播</span><span>热度 2.9 万</span></div>
+          <p>围绕非虚构作品做章节串讲，每次四十分钟，结束后留出提问时间。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>1548</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/reading-night">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="音乐" data-keywords="琴键漫谈 音乐 钢琴 器乐">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v器乐频道钢琴演奏特写，黑白琴键与手指" loading="lazy" width="700" height="394"><span class="live">直播中</span></div>
+        <div class="body">
+          <span class="cat">音乐</span>
+          <h3>琴键漫谈</h3>
+          <div class="meta"><span>20:00 开播</span><span>热度 6.2 万</span></div>
+          <p>钢琴即兴与曲目赏析交替进行，讲解段落结构，适合初学琴的观众跟练。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>2033</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/piano-talk">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="游戏" data-keywords="合作开黑室 游戏 组队 娱乐">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v游戏娱乐频道多人合作画面的屏幕显示与桌面设备" loading="lazy" width="700" height="394"><span class="live">直播中</span></div>
+        <div class="body">
+          <span class="cat">游戏</span>
+          <h3>合作开黑室</h3>
+          <div class="meta"><span>21:30 开播</span><span>热度 9.8 万</span></div>
+          <p>四机位同步画面，偏重队伍沟通过程，节奏轻松，适合作为背景音。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>4106</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/coop-room">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="户外" data-keywords="海边撒网人 户外 海钓 纪实">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v户外纪实频道海面日出，渔民在船头撒网作业" loading="lazy" width="700" height="394"><span class="live">直播中</span></div>
+        <div class="body">
+          <span class="cat">户外</span>
+          <h3>海边撒网人</h3>
+          <div class="meta"><span>05:40 开播</span><span>热度 4.3 万</span></div>
+          <p>清晨出海纪实，镜头稳定，主要记录潮汐、渔获与海边天气变化。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>889</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/seaside-net">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="知识" data-keywords="影像修复手记 知识 剪辑 技术">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v技术讲解频道剪辑台画面，双显示器与彩色调色界面" loading="lazy" width="700" height="394"><span class="live">直播中</span></div>
+        <div class="body">
+          <span class="cat">知识</span>
+          <h3>影像修复手记</h3>
+          <div class="meta"><span>20:30 开播</span><span>热度 3.4 万</span></div>
+          <p>分享老素材降噪、去划痕与色彩还原的实操流程，参数会同步显示在屏幕上。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>1176</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/film-repair">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="生活" data-keywords="阳台植物志 生活 园艺 养护">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v生活园艺频道阳台绿植近景，叶片带水珠与花盆排列" loading="lazy" width="700" height="394"><span class="live">直播中</span></div>
+        <div class="body">
+          <span class="cat">生活</span>
+          <h3>阳台植物志</h3>
+          <div class="meta"><span>17:00 开播</span><span>热度 2.6 万</span></div>
+          <p>每周记录扦插与换盆过程，用固定机位拍延时，能直观看到生长变化。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>634</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/balcony-plants">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="音乐" data-keywords="民谣小站 音乐 弹唱 民谣">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v民谣弹唱频道木吉他特写，琴弦与手指拨弦动作" loading="lazy" width="700" height="394"><span class="live">直播中</span></div>
+        <div class="body">
+          <span class="cat">音乐</span>
+          <h3>民谣小站</h3>
+          <div class="meta"><span>19:00 开播</span><span>热度 5.7 万</span></div>
+          <p>一人一琴的固定节目，弹唱为主、讲解和弦为辅，曲目每周更新一次。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>1742</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/folk-station">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="ch-card" data-cat="知识" data-keywords="图纸里的城市 知识 建筑 讲述">
+        <div class="cover"><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=700&q=70" alt="黄爪丅v建筑科普频道城市建筑立面仰拍，玻璃幕墙反射天空" loading="lazy" width="700" height="394"><span class="live">预约</span></div>
+        <div class="body">
+          <span class="cat">知识</span>
+          <h3>图纸里的城市</h3>
+          <div class="meta"><span>23:00 开播</span><span>热度 1.9 万</span></div>
+          <p>从老街区与新建物对比入手，讲建筑功能与城市变迁，适合睡前轻听。</p>
+          <div class="actions">
+            <button class="mini-btn" type="button" data-like-btn><span data-like-num>521</span> 赞</button>
+            <button class="mini-btn" type="button" data-fav-btn aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" type="button" data-copy="https://www.huangzhuatv.example/channel/city-drawing">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="no-result" id="noResult">没有匹配到相关频道。可以尝试更换关键词，或切换到“全部”分类查看所有黄爪丅v频道。</div>
+  </div>
+</section>
+
+<!-- 观看步骤 -->
+<section class="block" id="steps" aria-labelledby="stepsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">How To Watch</span>
+      <h2 id="stepsTitle">四步完成黄爪丅v直播观看</h2>
+      <p>黄爪丅v不要求安装插件，也不要求注册即可试看。下面四个步骤覆盖了绝大多数使用场景，按顺序操作通常能在一分钟内进入画面。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>选择网络环境</h3>
+        <p>优先使用稳定的 Wi‑Fi 或有线网络。移动数据下建议在播放器里选择 720P 省流档位，可显著降低偶发缓冲。若使用浏览器隐私模式，请允许必要的缓存，否则清晰度切换会变慢。</p>
+      </div>
+      <div class="step">
+        <h3>进入频道并选清晰度</h3>
+        <p>在频道入口页点击目标卡片，播放器默认以自动模式启动。地铁、电梯等信号不稳的环境中，可手动锁定 540P，等信号恢复后再切回自动，避免反复跳档。</p>
+      </div>
+      <div class="step">
+        <h3>调整播放参数</h3>
+        <p>黄爪丅v播放器支持倍速、画中画与弹幕开关。屏幕较小的手机上，关闭弹幕可让字幕更清楚；使用投屏时建议关闭省电模式，防止后台挂起造成画面中断。</p>
+      </div>
+      <div class="step">
+        <h3>保存观看记录</h3>
+        <p>收藏频道后可在一处快速回到常看内容。黄爪丅v会记录上次播放的清晰度与音量，下次进入自动沿用，不必每次重新设置。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 动态资讯 -->
+<section class="block" id="news" aria-labelledby="newsTitle" style="background:#eef4f3">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">News &amp; Updates</span>
+      <h2 id="newsTitle">黄爪丅v 近期动态与观看提示</h2>
+      <p>平台侧的调整、频道侧的排期变化，都会影响观看体验。这里按时间顺序整理与黄爪丅v使用相关的公开信息，便于集中查阅。</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>黄爪丅v 播放器升级至第五代调度引擎</h3>
+          <p>新版调度把首帧探测与码率评估合并为一次计算，弱网环境下的首帧时间平均缩短约 0.5 秒。同时改进了断线重连逻辑，短线重连不再清空缓冲，画面恢复更接近原位置。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+          <h3>频道目录新增分类筛选与搜索提示</h3>
+          <p>频道入口页现在支持按内容分类过滤，并在关键词无匹配时给出替换建议。搜索支持频道名、主播名与简介中的关键词，输入时实时统计结果数量。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-10">2026 年 11 月 10 日</time>
+          <h3>晚间高峰时段启用双线路冗余</h3>
+          <p>20:00 至 23:00 为黄爪丅v观看高峰，平台对热度排名前五十的频道启用双线路冗余。当主线路抖动时自动切换备用线路，观众端通常只会感知到一次极短的清晰度回落。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          <h3>新增观看记录同步与收藏分组</h3>
+          <p>收藏列表支持自定义分组，可把常看频道固定在顶部。观看记录保留最近三十条，找回上一次看到的内容会更快。</p>
+        </article>
+      </div>
+
+      <div class="grid" style="gap:1.05rem;align-content:start">
+        <article class="card">
+          <span class="tagline">排期提示</span>
+          <h3>周末音乐现场集中开播</h3>
+          <p>每周五、周六晚 20:00 至 23:00，音乐类频道密度最高。若同时关注多个演出频道，建议提前收藏并在开播前十分钟进入，避免开场瞬间的并发加载导致等待时间变长。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">观看提示</span>
+          <h3>凌晨时段的省流档位建议</h3>
+          <p>凌晨带宽普遍宽裕，但部分移动网络会执行夜间限速策略。此时手动选择 720P 往往比自动模式更稳定，尤其在长时间挂机收听类频道时更明显。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">体验提示</span>
+          <h3>投屏与画中画的使用边界</h3>
+          <p>黄爪丅v支持画中画小窗，但部分系统会在锁屏后挂起媒体会话。需要长时间收听的观众，建议保持页面在前台并将屏幕亮度调低，比后台播放更可靠。</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="block" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">黄爪丅v 常见问题</h2>
+      <p>下面这些问题来自实际使用中的高频咨询。点击问题标题即可展开答案。</p>
+    </div>
+    <div class="faq" id="faqList">
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">黄爪丅v 需要注册才能观看吗？</button>
+        <div class="faq-a"><p>不需要。黄爪丅v的大部分频道支持访客直接观看，注册主要用于保存收藏分组、观看记录同步以及弹幕发言。若只是临时观看某个频道，访客模式已经足够，且不会留存多余的账号信息。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么画面一直停在加载中？</button>
+        <div class="faq-a"><p>多数情况与本地网络有关。建议依次排查：确认频道仍在开播状态；切换至 720P 或 540P；关闭浏览器中可能拦截媒体请求的插件；最后尝试刷新页面重建连接。若同一网络下其他频道正常，则问题更可能出在单条频道的线路侧。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机端看黄爪丅v很烫，怎么缓解？</button>
+        <div class="faq-a"><p>降低分辨率和帧率是最直接的办法。把播放器固定到 720P，关闭弹幕动画与礼物特效，避免同时打开多个标签页，通常能让机身温度明显下降。观看直播类内容时，长时间高亮度也是发热主因，适当降低屏幕亮度会有帮助。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏的频道下次从哪里进入？</button>
+        <div class="faq-a"><p>在频道卡片上点击“收藏”后，按钮会变为已收藏状态。已收藏的频道会在收藏列表顶部显示，并保留频道所属分类与最近开播时间，方便你判断是否值得再次进入。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">误触了喜欢按钮能取消吗？</button>
+        <div class="faq-a"><p>可以。喜欢按钮为可切换状态，再次点击会恢复到点击前的状态，计数也会同步回落。黄爪丅v不会因为一次误触而持续累加，计数以最后一次有效操作为准。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">直播回看能保留多久？</button>
+        <div class="faq-a"><p>回看保留时长由各频道自行设置，黄爪丅v默认区间为 24 至 72 小时。频道页会标注当前回看有效期，超过期限后内容将从列表中移除，建议需要的内容提前观看或做好本地记录。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同一频道在两个设备上清晰度不同？</button>
+        <div class="faq-a"><p>清晰度由各设备独立判定。黄爪丅v会根据当前带宽、屏幕分辨率和此前播放稳定性给出默认档位，因此同一频道在不同网络和设备上可能不一致。这属于正常现象，并不代表频道本身有差异。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何把频道分享给朋友？</button>
+        <div class="faq-a"><p>频道卡片上的“复制链接”按钮会把当前频道地址写入剪贴板，页面下方会给出复制成功的提示。对方打开链接后即可进入对应频道，无需额外设置。</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 安全指南 -->
+<section class="block" id="safety" aria-labelledby="safetyTitle" style="background:#eef4f3">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Safety Guide</span>
+      <h2 id="safetyTitle">黄爪丅v 安全观看与账号保护</h2>
+      <p>观看体验建立在安全之上。黄爪丅v在页面与播放流程上做了基础防护，同时也希望观众了解几条简单但有效的自我保护习惯。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="icon-chip" aria-hidden="true">A</span>
+        <h3>只从已知入口进入</h3>
+        <p>请通过黄爪丅v官方入口或你已收藏的地址访问，避免点击来源不明的短链接与跳转页。页面层级异常、要求额外安装软件或填写敏感信息的入口，都应视为可疑并立即关闭。</p>
+      </article>
+      <article class="card">
+        <span class="icon-chip" aria-hidden="true">B</span>
+        <h3>账号信息最小化</h3>
+        <p>黄爪丅v观看本身不依赖账号。确需注册时，使用独立密码并开启二次验证，不要与其他平台共用同一套凭据。任何主动索要验证码的行为都不属于正常运营流程。</p>
+      </article>
+      <article class="card">
+        <span class="icon-chip" aria-hidden="true">C</span>
+        <h3>理性对待诱导性内容</h3>
+        <p>直播间内的外部链接与私下交易请保持谨慎。遇到承诺高额回报、要求私下转账或引导至站外支付的情况，应直接退出并向平台反馈，不必继续沟通。</p>
+      </article>
+      <article class="card">
+        <span class="icon-chip" aria-hidden="true">D</span>
+        <h3>保护个人设备环境</h3>
+        <p>保持浏览器与系统更新，谨慎授予摄像头、麦克风与通知权限。公共设备观看后建议清理缓存并退出登录，避免观看记录与收藏信息被他人看到。</p>
+      </article>
+      <article class="card">
+        <span class="icon-chip" aria-hidden="true">E</span>
+        <h3>举报与反馈通道</h3>
+        <p>发现内容异常、画面违规或行为不当，可通过频道页的反馈入口提交说明。提供频道名称、发生时间与简要描述，能帮助平台更快定位并处理。</p>
+      </article>
+      <article class="card">
+        <span class="icon-chip" aria-hidden="true">F</span>
+        <h3>合理安排观看时间</h3>
+        <p>长时间连续观看直播容易造成眼部疲劳与作息紊乱。黄爪丅v建议每小时起身活动一次，夜间观看时开启护眼色温并适当降低亮度，把观看节奏控制在舒适范围内。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="block" aria-label="开始观看">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <span class="eyebrow" style="border-color:rgba(226,160,63,.55)">Start Now</span>
+        <h2>现在就在黄爪丅v 找到你的频道</h2>
+        <p>从声音现场到山路骑行，从厨房慢时光到图纸里的城市，黄爪丅v把正在直播和即将开播的内容集中呈现，打开页面即可开始。</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#entries">进入频道目录</a>
+        <button class="btn btn-ghost" type="button" data-copy="https://www.huangzhuatv.example/entries">复制目录链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site" aria-labelledby="footTitle">
+  <div class="wrap">
+    <h2 id="footTitle" style="position:absolute;left:-9999px">黄爪丅v 页脚信息</h2>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" style="color:#e8f4f3">
+          <span class="dot" aria-hidden="true">Tv</span>
+          黄爪丅v
+        </a>
+        <p>黄爪丅v是一个面向中文用户的直播观看平台，聚焦清晰稳定的播放体验、清晰的频道分类与可靠的入口导航，让每一次打开页面都有明确去处。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#entries">频道入口</a></li>
+          <li><a href="#steps">看播步骤</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#safety">安全指南</a></li>
+          <li><a href="#entries">清晰度说明</a></li>
+          <li><a href="#steps">播放排查</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于黄爪丅v</h4>
+        <ul>
+          <li>内容分类：音乐 · 游戏 · 生活 · 户外 · 知识</li>
+          <li>服务时间：全天候运行</li>
+          <li>更新时间：2026 年 12 月 3 日</li>
+          <li>反馈建议：通过站内入口提交</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黄爪丅v 版权所有 · 黄爪丅v直播与入口导航</span>
+      <span class="links"><a href="#top">返回顶部</a><a href="#faq">常见问题</a><a href="#safety">安全提示</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黄爪丅v",
+  "alternateName":"黄爪丅v直播",
+  "url":"https://www.huangzhuatv.example/",
+  "description":"黄爪丅v是面向中文用户的视频直播与网页观看平台，提供频道入口导航、清晰度选择与播放问题排查说明。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黄爪丅v",
+    "url":"https://www.huangzhuatv.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 滚动进度 + 回到顶部 + 导航高亮 */
+  var bar = document.getElementById('bar');
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section.block[id]'));
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop || document.body.scrollTop;
+    var total = (h.scrollHeight - h.clientHeight) || 1;
+    bar.style.width = Math.min(100, (scrolled/total)*100) + '%';
+    if(scrolled > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+
+    var current = '';
+    sections.forEach(function(s){
+      if(s.getBoundingClientRect().top <= 130){ current = s.id; }
+    });
+    navLinks.forEach(function(a){
+      var match = a.getAttribute('href') === '#' + current;
+      a.classList.toggle('active', match);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-copy]');
+    if(!btn) return;
+    var text = btn.getAttribute('data-copy');
+    var done = function(){ toast('链接已复制到剪贴板'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(text, done); });
+    } else {
+      fallback(text, done);
+    }
+  });
+  function fallback(text, cb){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      cb();
+    }catch(err){
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  /* 点赞 + 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like-btn]');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('[data-like-num]');
+      if(!numEl) return;
+      var n = parseInt(numEl.textContent.replace(/[^0-9]/g,''), 10) || 0;
+      var liked = likeBtn.getAttribute('data-liked') === 'true';
+      if(liked){
+        numEl.textContent = n - 1;
+        likeBtn.setAttribute('data-liked','false');
+        likeBtn.classList.remove('on');
+        toast('已取消喜欢');
+      } else {
+        numEl.textContent = n + 1;
+        likeBtn.setAttribute('data-liked','true');
+        likeBtn.classList.add('on');
+        toast('已为频道点赞');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav-btn]');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        favBtn.setAttribute('aria-pressed','false');
+        favBtn.classList.remove('on');
+        favBtn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        favBtn.setAttribute('aria-pressed','true');
+        favBtn.classList.add('on');
+        favBtn.textContent = '★ 已收藏';
+        toast('已收藏该频道');
+      }
+    }
+  });
+
+  /* 频道搜索 + 分类筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var grid = document.getElementById('channelGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.ch-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var resultNote = document.getElementById('resultNote');
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchQ = !q || keys.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var catLabel = activeCat === 'all' ? '全部' : activeCat;
+    if(shown === 0){
+      resultNote.textContent = '没有符合条件的频道。';
+      noResult.style.display = 'block';
+    } else {
+      resultNote.textContent = '共 ' + cards.length + ' 个频道，当前显示 ' + shown + ' 个（分类：' + catLabel + '）' + (q ? '，关键词：' + searchInput.value.trim() : '') + '。';
+      noResult.style.display = 'none';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('search', applyFilter);
+  applyFilter();
+
+  /* FAQ 展开折叠 */
+  var faqQs = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqQs.forEach(function(q){
+    var panel = q.nextElementSibling;
+    q.addEventListener('click', function(){
+      var open = q.getAttribute('aria-expanded') === 'true';
+      if(open){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+  window.addEventListener('resize', function(){
+    faqQs.forEach(function(q){
+      if(q.getAttribute('aria-expanded') === 'true'){
+        var p = q.nextElementSibling;
+        p.style.maxHeight = p.scrollHeight + 'px';
+      }
+    });
+  });
+})();
+</script>
+</body>
+  </html>
